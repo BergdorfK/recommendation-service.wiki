@@ -1,4 +1,4 @@
-Welcome to the recommendation-service wiki!
+
 1. Общая информация
 
 Название проекта: Recommendation Service
